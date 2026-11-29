@@ -4104,3 +4104,10 @@ body:has(.agenda-page,.calendar-page,.comunicados-page,.schedule-page,.grades-pa
 }
 @media (max-width: 900px){.rs-shell .rs-top-actions{z-index:80}.notif-pop{top:120px}}
 @media (max-width: 600px){.rs-shell .rs-top-actions{margin-right:10px}}
+@media (max-width: 900px){
+  .rs-shell .rs-panel.notice{display:flex;flex-direction:column;align-items:stretch;gap:8px;width:100%;box-sizing:border-box;min-width:0}
+  .rs-shell .rs-panel.notice .rs-row{flex-wrap:wrap}
+  .rs-shell .rs-panel.notice .rs-actions{display:flex;flex-wrap:wrap;gap:8px}
+  .rs-shell .rs-panel.notice .rs-actions button{flex:1 1 140px}
+}
+.rs-shell .rs-panel.notice .rs-badge{position:static;font-size:11px}
