@@ -3785,7 +3785,7 @@ button.zx-card.selected {
 .rs-shell .rs-outline.on{background:#fff}
 .rs-shell .rs-pills button{border:1px solid var(--ac);color:var(--ac);background:#fff;font-size:12px;font-weight:500;padding:6px 16px}
 .rs-shell .rs-pills button.active{background:var(--ac);color:var(--ac-ink)}
-.rs-shell .rs-theme-coordenacao .rs-yellow,.rs-shell .rs-yellow{background:#f5c431;color:#2b2100}
+.rs-shell .rs-theme-coordenacao .rs-yellow,.rs-shell .rs-yellow{background:#00a84f;color:#fff}
 /* cartões */
 .rs-shell .rs-card,.rs-shell .rs-panel,.rs-shell .rs-stat,.rs-shell .social-card{background:#fff;border:0;border-radius:14px;box-shadow:0 1px 5px rgba(20,40,30,.08)}
 .rs-shell .rs-stat{border-top:3px solid var(--ac)}
@@ -4006,15 +4006,15 @@ body:has(.agenda-page,.calendar-page,.comunicados-page,.schedule-page,.grades-pa
 .fg-role,.fg-submit{background:#00a04a}.fg-role{box-shadow:0 4px 0 #007a38}.fg-role:hover,.fg-submit:hover{background:#00b552}
 
 /* ===== Destaque do acesso à rede social ===== */
-.social-cta{position:relative;overflow:hidden;display:flex;align-items:center;gap:18px;margin:0 0 20px;padding:22px 26px;border-radius:18px;color:#fff;text-decoration:none;background:linear-gradient(100deg,#f5b800,#ff8a00);box-shadow:0 8px 22px rgba(255,140,0,.35);transition:transform .15s,box-shadow .15s}
-.social-cta:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(255,140,0,.45)}
+.social-cta{position:relative;overflow:hidden;display:flex;align-items:center;gap:18px;margin:0 0 20px;padding:22px 26px;border-radius:18px;color:#fff;text-decoration:none;background:linear-gradient(100deg,#00a84f,#006b30);box-shadow:0 8px 22px rgba(0,107,48,.3);transition:transform .15s,box-shadow .15s}
+.social-cta:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,107,48,.4)}
 .social-cta::after{content:"";position:absolute;right:-50px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.18);pointer-events:none}
 .social-cta-icon{flex:none;width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,.28);display:grid;place-items:center}
 .social-cta-text{flex:1;display:grid;gap:3px;position:relative;z-index:1}
 .social-cta-text small{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
 .social-cta-text strong{font-family:var(--font-title),Arial,sans-serif;font-size:21px;line-height:1.2}
 .social-cta-text em{font-style:normal;font-size:13px;opacity:.95}
-.social-cta-go{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#c25e00;font-weight:700;border-radius:999px;padding:11px 20px;white-space:nowrap}
+.social-cta-go{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#006b30;font-weight:700;border-radius:999px;padding:11px 20px;white-space:nowrap}
 @media(max-width:640px){.social-cta{flex-wrap:wrap}.social-cta-go{width:100%;justify-content:center}}
 
 /* ===== Tela inicial: tons refinados ===== */
@@ -4090,3 +4090,18 @@ body:has(.agenda-page,.calendar-page,.comunicados-page,.schedule-page,.grades-pa
 .rs-shell .rs-side-bottom .rs-reset{width:100%;margin-top:6px;font-size:11px;color:#7a8780;background:transparent;border:0;text-align:left;padding:6px 13px;cursor:pointer}
 .rs-shell .rs-side-bottom .rs-reset:hover{color:#1c2a22;text-decoration:underline;background:transparent}
 @media (max-width: 900px){.rs-shell .rs-side-bottom .rs-reset{display:none}}
+
+/* ===== Ajustes mobile: perfil, notificações ===== */
+.notif-backdrop{position:fixed;inset:0;z-index:79;background:rgba(10,30,20,.25);border:0;padding:0}
+.notif-pop-head{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid #eef2f7;font-size:13px;font-weight:700;color:#17385c}
+.notif-pop-head button{border:0;background:#eef2f7;border-radius:50%;width:28px;height:28px;padding:0;display:grid;place-items:center;cursor:pointer}
+.notif-pop{z-index:80}
+@media (max-width: 900px){
+  .notif-pop{position:fixed;left:12px;right:12px;top:72px;width:auto;max-height:70vh;overflow-y:auto}
+  .rs-shell .profile-hero{margin:-16px -14px 16px;padding:96px 16px 16px;flex-direction:column;align-items:flex-start;gap:8px;background-size:100% 88px}
+  .rs-shell .profile-hero>:first-child{left:16px;top:44px;width:80px;height:80px;font-size:22px}
+  .rs-shell .profile-hero h2{font-size:20px}
+  .rs-shell .profile-hero .outline-button{margin-left:0;width:100%;justify-content:center;text-align:center}
+  .rs-shell .profile-tabs{display:flex;flex-wrap:wrap;gap:8px}
+}
+@media (max-width: 900px){.rs-shell .rs-top-actions{z-index:80}.notif-pop{top:120px}}
