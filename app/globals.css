@@ -3766,7 +3766,6 @@ button.zx-card.selected {
 .rs-shell .rs-role-pill{align-self:flex-start;margin:-14px 0 14px 14px;background:var(--ac);color:var(--ac-ink);border-radius:999px;padding:3px 10px;font-size:10px;font-weight:700}
 .rs-shell .rs-side nav{display:flex;flex-direction:column;gap:6px;margin:0}
 .rs-shell .rs-side nav button,.rs-shell .rs-side-bottom button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:transparent;color:var(--ac);font:inherit;font-size:14px;padding:11px 13px;border-radius:9px;cursor:pointer;text-align:left}
-.rs-shell.rs-theme-coordenacao .rs-side nav button,.rs-shell.rs-theme-coordenacao .rs-side-bottom button:not(.rs-leave){color:#006b30}
 .rs-shell .rs-side nav button:hover,.rs-shell .rs-side-bottom button:hover{background:var(--ac-soft)}
 .rs-shell .rs-side nav button.active,.rs-shell .rs-side-bottom button.active{background:var(--ac);color:var(--ac-ink);border-radius:9px}
 .rs-shell .rs-side-bottom{margin-top:auto;display:flex;flex-direction:column;gap:6px}
@@ -4097,10 +4096,11 @@ body:has(.agenda-page,.calendar-page,.comunicados-page,.schedule-page,.grades-pa
 .notif-pop{z-index:80}
 @media (max-width: 900px){
   .notif-pop{position:fixed;left:12px;right:12px;top:72px;width:auto;max-height:70vh;overflow-y:auto}
-  .rs-shell .profile-hero{margin:-16px -14px 16px;padding:96px 16px 16px;flex-direction:column;align-items:flex-start;gap:8px;background-size:100% 88px}
+  .rs-shell .profile-hero{margin:-16px -14px 16px;width:calc(100% + 28px);max-width:none;box-sizing:border-box;padding:134px 16px 16px;flex-direction:column;align-items:flex-start;gap:8px;background-size:100% 88px}
   .rs-shell .profile-hero>:first-child{left:16px;top:44px;width:80px;height:80px;font-size:22px}
   .rs-shell .profile-hero h2{font-size:20px}
   .rs-shell .profile-hero .outline-button{margin-left:0;width:100%;justify-content:center;text-align:center}
   .rs-shell .profile-tabs{display:flex;flex-wrap:wrap;gap:8px}
 }
 @media (max-width: 900px){.rs-shell .rs-top-actions{z-index:80}.notif-pop{top:120px}}
+@media (max-width: 600px){.rs-shell .rs-top-actions{margin-right:10px}}
