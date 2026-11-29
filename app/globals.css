@@ -3808,7 +3808,7 @@ button.zx-card.selected {
 .rs-challenge{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:11px;margin-bottom:8px}.rs-challenge .rs-bar{grid-column:1/-1;height:6px}
 .rs-medals{display:flex;justify-content:space-around}.rs-medals span{display:grid;justify-items:center;gap:3px;font-size:10px}
 .medal,.rs-medals i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:18px;color:#fff;border:3px solid #fff;box-shadow:0 0 0 3px var(--mc,#00893f);background:var(--mc,#00893f)}
-.medal.green{--mc:#00893f}.medal.indigo{--mc:#006b30}.medal.gold{--mc:#00893f}.medal.red{--mc:#d62828}.medal.dark{--mc:#3d4a44}
+.medal.green{--mc:#00893f}.medal.indigo{--mc:#006b30}.medal.gold{--mc:#c9971c;background:linear-gradient(135deg,#ffe27a,#e0a81f 55%,#b8860b)}.medal.silver{--mc:#9aa5b1;background:linear-gradient(135deg,#f1f4f7,#b7c0ca 55%,#8993a0);color:#3d4752}.medal.bronze{--mc:#a9692f;background:linear-gradient(135deg,#e6a76b,#c07a3c 55%,#8f5424)}.medal.red{--mc:#d62828}.medal.dark{--mc:#3d4a44}
 /* murais: post-its */
 .rs-shell .rs-notes{gap:22px 16px}
 .rs-shell .rs-note{background:#ffe680;border-radius:2px;box-shadow:0 8px 14px rgba(80,60,0,.22);min-height:112px;padding:20px 16px 12px}

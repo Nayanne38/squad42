@@ -320,9 +320,9 @@ export const hobbyCategories = ["Todos", "Esportes", "Artes", "Jogos", "Música"
 
 export type Achievement = { letter: string; label: string; color: string };
 export const achievements: Achievement[] = [
-  { letter: "S", label: "Sequência de 7 dias", color: "green" },
-  { letter: "A", label: "Ajudante", color: "indigo" },
   { letter: "10", label: "Nota 10", color: "gold" },
+  { letter: "S", label: "Sequência de 7 dias", color: "silver" },
+  { letter: "A", label: "Ajudante", color: "bronze" },
   { letter: "L", label: "Leitor", color: "red" },
   { letter: "G", label: "Líder de grupo", color: "green" },
   { letter: "X", label: "Enxadrista", color: "dark" },
