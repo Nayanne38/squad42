@@ -3699,8 +3699,8 @@ button.zx-card.selected {
 .rs-side .rs-brand img{width:40px;height:40px;object-fit:contain}
 .rs-side .rs-brand small{display:block;color:var(--muted);font-size:11px}
 .rs-role-pill{display:inline-block;margin:4px 0 14px;padding:5px 12px;border-radius:999px;background:var(--rs-mint);color:var(--rs-green-dark);font-size:12px;font-weight:700}
-.rs-role-pill.role-funcionario,.rs-role-pill.role-responsavel{background:#e8e8ff;color:var(--rs-indigo)}
-.rs-role-pill.role-coordenacao{background:#fff3cc;color:#8a6200}
+.rs-role-pill.role-funcionario,.rs-role-pill.role-responsavel{background:#e6f4ea;color:var(--rs-indigo)}
+.rs-role-pill.role-coordenacao{background:#e6f4ea;color:#006b30}
 .rs-side nav button.active{background:var(--rs-green);color:#fff;border-radius:999px}
 .rs-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px}
 .rs-head h1{margin:0;font-size:26px;color:var(--rs-ink)}.rs-head p{margin:4px 0 0;color:var(--muted)}
@@ -3727,7 +3727,7 @@ button.zx-card.selected {
 .rs-bar{height:8px;background:#e8eee9;border-radius:99px;overflow:hidden;flex:1}.rs-bar i{display:block;height:100%;background:var(--rs-green)}
 .rs-bar i.tone-indigo{background:var(--rs-indigo)}.rs-bar i.tone-gold{background:var(--rs-gold)}.rs-bar i.tone-red{background:var(--rs-red)}
 .rs-badge{display:inline-block;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;background:var(--rs-mint);color:var(--rs-green-dark)}
-.rs-badge.new{background:#e8e8ff;color:var(--rs-indigo)}.rs-badge.draft{background:#eef0f2;color:#5b6773}.rs-badge.warn{background:#fff3cc;color:#8a6200}.rs-badge.floating{position:absolute;top:10px;right:10px}
+.rs-badge.new{background:#e6f4ea;color:var(--rs-indigo)}.rs-badge.draft{background:#eef0f2;color:#5b6773}.rs-badge.warn{background:#e6f4ea;color:#006b30}.rs-badge.floating{position:absolute;top:10px;right:10px}
 .rs-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.rs-cards.four{grid-template-columns:repeat(4,1fr)}
 .rs-card{position:relative;background:#fff;border:1px solid var(--rs-line);border-radius:14px;padding:14px;text-align:left;display:flex;flex-direction:column;gap:6px;cursor:pointer;font:inherit}
 .rs-card.center{align-items:center;text-align:center;cursor:default}.rs-card h3{margin:0;font-size:15px;color:var(--rs-ink)}.rs-card p,.rs-card small{margin:0;color:var(--muted);font-size:12px}
