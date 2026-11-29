@@ -26,7 +26,7 @@ export function ProfileView({ role, posts, ownPostIds, likedPosts, groups = [], 
     <Avatar initials={me.initials} color="blue" />
     <div>
       <h2>{profileLabels[role]}</h2>
-      <p>{role === "aluno" ? "Aluno · 8º Ano A" : role === "responsavel" ? "Responsável de Rafael da Silva Moura" : "Coordenação Pedagógica"}</p>
+      <p>{role === "aluno" ? "Aluno · 8º Ano A" : role === "responsavel" ? "Responsável de Rafael da Silva Moura" : me.roleTitle}</p>
     </div>
     <Link className="outline-button" href={`/${role === "coordenacao" ? "direcao" : role}/perfil`}><Pencil />Editar perfil e foto</Link>
   </div>
